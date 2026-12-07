@@ -3,18 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Abdullah-jaweek">
-    <meta name="keyworeds" content="dentist, tooth, teeth, laser cleaning, Dental fillings, root canal treatment, teeth whitening, crown and bridges, veneers, smile makeover, dental implants, orthodontics">
-    <meta name="description" content="This is a simple website written in HTML and CSS. It's not a real appointment-booking site—it's simply a site to showcase my skills in these two languages, especially responsiveness.">
     <title>Mr. Dentist</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <meta property="og:titel" content="Our Clinic">
+    <meta property="og:type" content="Website">
+    <meta property="og:image" content="images/Webpage-logo.jpg">
+    <meta property="og:url" content="https://abdullah-jaweek.github.io/Mr.dentist/">
+    <meta property="og:description" content="This is a simple website written in HTML and CSS. It's not a real appointment-booking site—it's simply a site to showcase my skills in these two languages, especially responsiveness">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Mr.dentist">
 </head>
 <body>
     <div class="site-layout">
+        <!-- Top navbar -->
         <header class="site-header">
             <nav class="nav-bar">
                 <div class="nav-container">
@@ -37,21 +43,18 @@
                             <li><a href="#Clinic-hours">Clinic hours</a></li>
                             <li><a href="#Booking">Booking</a></li>
                         </ul>
-
-                        <div class="search-box">
-                            <input type="search" class="search-input" aria-label="Search in page" placeholder="Search...">
-                            <i class="bi bi-search search-icon"></i>
-                        </div>
                     </div>
                 </div>
             </nav>
         </header>
 
         <main class="main-section">
+            <!-- Quick booking link -->
             <div class="hero-cta-bar">
                 <a href="#Booking" class="hero-book-link">Book now</a>
             </div>
 
+            <!-- Home section -->
             <section id="Home" class="sub-section home-section">
                 <div class="home-content">
                     <h1>Modern Dentistry for a Confident Smile</h1>
@@ -66,60 +69,61 @@
                 </div>
             </section>
 
+            <!-- Services section -->
             <section id="Services" class="sub-section services-section">
                 <h2>This clinic offers a wide range of services for dental health, aesthetics, and whitening. Here is a summary of these services along with their prices</h2>
                 <div class="services-grid">
                     <article class="service-card">
-                        <img src="images/images.jpg"  alt="laser-cleaning-image">
+                        <img src="images/laser-cleaning.jpg" alt="laser-cleaning">
                         <h3 class="service-name">Laser Cleaning</h3>
                         <p class="service-details">Gentle plaque and stain removal with polishing to protect gums and leave teeth fresh.</p>
                         <span class="card-price">$20</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/dental-filling.jpg"  alt="dental-filling-image">
+                        <img src="images/dental-filling.jpg" alt="dental-filling">
                         <h3 class="service-name">Dental Fillings</h3>
                         <p class="service-details">Cavity treatment and tooth restoration using durable fillings that match your natural tooth.</p>
                         <span class="card-price">$25</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Root-Canal-Treatment.jpg" alt="Root-Canal-Treatment-image">
+                        <img src="images/Root-Canal-Treatment.jpg" alt="Root-Canal-Treatment">
                         <h3 class="service-name">Root Canal Treatment</h3>
                         <p class="service-details">Precise cleaning and relief of infected tooth roots to save natural teeth comfortably.</p>
                         <span class="card-price">$40</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Teeth-Whitening.jpg" alt="Teeth-Whitening-image">
+                        <img src="images/Teeth-Whitening.jpg" alt="Teeth-Whitening">
                         <h3 class="service-name">Teeth Whitening</h3>
                         <p class="service-details">Safe brightening treatments to lift stains and reveal a naturally radiant smile.</p>
                         <span class="card-price">$55</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Crowns-and-bridges.jpg" alt="Crowns-abd-bridges-image">
+                        <img src="images/Crowns-and-bridges.jpg" alt="Crowns-and-bridges">
                         <h3 class="service-name">Crowns &amp; Bridges</h3>
                         <p class="service-details">Custom fixed restorations that protect weak teeth or replace missing ones naturally.</p>
                         <span class="card-price">$60</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Veneers-Smile Makeover.jpg" alt="Veneers-Smile Makeover-image">
+                        <img src="images/Veneers-Smile Makeover.jpg" alt="Veneers-Smile Makeover">
                         <h3 class="service-name">Veneers / Smile Makeover</h3>
                         <p class="service-details">Thin ceramic shells crafted to enhance tooth color, shape, and overall smile symmetry.</p>
                         <span class="card-price">$90</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Dental-Implants.jpg" alt="DentalImplants-image">
+                        <img src="images/Dental-Implants.jpg" alt="Dental-Implants">
                         <h3 class="service-name">Dental Implants</h3>
                         <p class="service-details">Sturdy artificial roots replacing missing teeth for lasting strength and natural function.</p>
                         <span class="card-price">$300</span>
                     </article>
 
                     <article class="service-card">
-                        <img src="images/Orthodontics.jpg" alt="Orthodontics-image">
+                        <img src="images/Orthodontics.jpg" alt="Orthodontics">
                         <h3 class="service-name">Orthodontics</h3>
                         <p class="service-details">Gradual tooth and bite alignment for a straighter, healthier, well-balanced smile.</p>
                         <span class="card-price">$500</span>
@@ -127,6 +131,7 @@
                 </div>
             </section>
 
+            <!-- Clinic schedule -->
             <section id="Clinic-hours" class="sub-section schedule-section">
                 <h2>The following schedule outlines the clinic's operating hours for visits, inquiries, and bookings</h2>
                 <div class="table-box">
@@ -187,6 +192,7 @@
                 </div>
             </section>
 
+            <!-- Booking form -->
             <section id="Booking" class="sub-section booking-section">
                 <form action="#" method="post" class="circular-booking-form" onsubmit="event.preventDefault(); alert('Appointment booked successfully! Check your email to see your appointment.');">
                     <div class="form-field">
@@ -224,8 +230,9 @@
             </section>
         </main>
 
+        <!-- Footer -->
         <footer class="site-footer">
-            <p>&copy; 2026 Mr. Dentist. All rights reserved.</p>
+            <p>&copy; 2026 Mr.Dentist All rights reserved</p>
         </footer>
     </div>
 </body>
